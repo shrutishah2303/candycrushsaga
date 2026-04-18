@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Candy Crush Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <header>
+      <h1>🍬 Candy Crush</h1>
+      <div class="stats">
+        <div class="stat-box">
+          <span class="label">SCORE</span>
+          <span class="value" id="score">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="label">MOVES</span>
+          <span class="value" id="moves">30</span>
+        </div>
+        <div class="stat-box">
+          <span class="label">LEVEL</span>
+          <span class="value" id="level">1</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="game-area">
+      <div class="board-container">
+        <div id="board"></div>
+      </div>
+      <div class="side-panel">
+        <div class="target-card">
+          <h3>🎯 Target</h3>
+          <p id="target-score">1000</p>
+        </div>
+        <button id="restart-btn" onclick="restartGame()">🔄 Restart</button>
+        <div class="legend">
+          <h4>Candies</h4>
+          <div class="candy-list" id="candy-legend"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="overlay" class="overlay hidden">
+      <div class="overlay-box">
+        <div class="overlay-icon" id="overlay-icon"></div>
+        <h2 id="overlay-title"></h2>
+        <p id="overlay-msg"></p>
+        <button onclick="restartGame()">Play Again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
